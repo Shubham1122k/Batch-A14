@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-03-20T16:07:25 IST" name="Default suite" finished-at="2026-03-20T16:07:29 IST" duration-ms="4777">
+    <groups>
+    </groups>
+    <test started-at="2026-03-20T16:07:25 IST" name="Default test" finished-at="2026-03-20T16:07:29 IST" duration-ms="4777">
+      <class name="basics.TestNGMainMethod">
+        <test-method signature="main()[pri:0, instance:basics.TestNGMainMethod@7b98f307]" started-at="2026-03-20T16:07:25 IST" name="main" finished-at="2026-03-20T16:07:29 IST" duration-ms="4720" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- main -->
+      </class> <!-- basics.TestNGMainMethod -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>

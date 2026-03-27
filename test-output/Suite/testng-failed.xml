@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Suite]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" parallel="classes" name="Test(failed)">
+    <classes>
+      <class name="basics.CreatingDependency2">
+        <methods>
+          <include name="createAc"/>
+          <include name="updateAcc"/>
+          <include name="deleteAcc"/>
+        </methods>
+      </class> <!-- basics.CreatingDependency2 -->
+      <class name="basics.CreatingDependency">
+        <methods>
+          <include name="updateAcc"/>
+          <include name="deleteAcc"/>
+          <include name="createAc"/>
+        </methods>
+      </class> <!-- basics.CreatingDependency -->
+      <class name="DDT.RealTimeProperties">
+        <methods>
+          <include name="login"/>
+        </methods>
+      </class> <!-- DDT.RealTimeProperties -->
+      <class name="basics.HelperMethod">
+        <methods>
+          <include name="Rcb"/>
+          <include name="csk"/>
+        </methods>
+      </class> <!-- basics.HelperMethod -->
+    </classes>
+  </test> <!-- Test(failed) -->
+</suite> <!-- Failed suite [Suite] -->
